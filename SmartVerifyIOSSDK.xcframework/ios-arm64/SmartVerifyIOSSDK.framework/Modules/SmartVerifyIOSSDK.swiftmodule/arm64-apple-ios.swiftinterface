@@ -1,0 +1,203 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SmartVerifyIOSSDK
+// swift-module-flags-ignorable:  -interface-compiler-version 6.1.2
+import AVKit
+import DeveloperToolsSupport
+import Foundation
+import Security
+@_exported import SmartVerifyIOSSDK
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public struct EnrollIdentityRequest : Swift.Encodable {
+  public let channelId: Swift.Int
+  public let refUserId: Swift.String
+  public let cui: Swift.String
+  public let biometricHash: Swift.String
+  public let unique: Swift.Bool
+  public init(channelId: Swift.Int, refUserId: Swift.String, cui: Swift.String, biometricHash: Swift.String, unique: Swift.Bool = false)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct EnrollIdentityAppRequest {
+  public let refUserId: Swift.String
+  public let cui: Swift.String
+  public init(refUserId: Swift.String, cui: Swift.String)
+}
+public struct EnrollIdentityResponse : Swift.Decodable {
+  public let administrativeModel: SmartVerifyIOSSDK.EnrollIdentityResponse.AdministrativeModel
+  public struct AdministrativeModel : Swift.Decodable {
+    public let code: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public var code: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public var success: Swift.Bool {
+    get
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+@_hasMissingDesignatedInitializers public class SmartVerifyConfig {
+  public static let shared: SmartVerifyIOSSDK.SmartVerifyConfig
+  public var channelId: Swift.Int
+  public var unique: Swift.Bool
+  @objc deinit
+}
+public enum Errors : Swift.Error {
+  case http(Swift.Int, data: Foundation.Data)
+  case network(any Swift.Error)
+  case invalidResponse
+  case invalidData
+  case unknown(Swift.String)
+  public var localizedDescription: Swift.String {
+    get
+  }
+}
+public protocol HTTPClient {
+  func postJSON(path: Swift.String, body: [Swift.String : Any]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+}
+final public class DefaultHTTPClient : SmartVerifyIOSSDK.HTTPClient {
+  public init()
+  final public func postJSON(path: Swift.String, body: [Swift.String : Any]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  @objc deinit
+}
+final public class VerifyPersonUseCase {
+  public init(repository: any SmartVerifyIOSSDK.VerifyPersonRepositoryProtocol)
+  final public func verifyPerson(_ request: SmartVerifyIOSSDK.VerifyPersonRequest) async -> SmartVerifyIOSSDK.VerifyPersonResponse
+  final public func verifyPerson(_ request: SmartVerifyIOSSDK.VerifyPersonAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.VerifyPersonResponse
+  @objc deinit
+}
+final public class EnrollPersonUseCase {
+  public init(repository: any SmartVerifyIOSSDK.EnrollPersonRepositoryProtocol)
+  final public func enrollPerson(_ request: SmartVerifyIOSSDK.EnrollPersonRequest) async -> SmartVerifyIOSSDK.EnrollPersonResponse
+  final public func enrollPerson(_ request: SmartVerifyIOSSDK.EnrollPersonAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.EnrollPersonResponse
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class BiometricCaptureService {
+  public static func captureBiometricData(from presenter: UIKit.UIViewController) async throws -> Swift.String
+  @objc deinit
+}
+public enum BiometricCaptureError : Swift.Error, Foundation.LocalizedError {
+  case captureFailed(Swift.String)
+  case userCancelled
+  case sdkNotAvailable
+  public var errorDescription: Swift.String? {
+    get
+  }
+}
+final public class EnrollIdentityUseCase {
+  public init(repository: any SmartVerifyIOSSDK.EnrollIdentityRepositoryProtocol)
+  final public func enrollIdentity(_ request: SmartVerifyIOSSDK.EnrollIdentityRequest) async -> SmartVerifyIOSSDK.EnrollIdentityResponse
+  final public func enrollIdentity(_ request: SmartVerifyIOSSDK.EnrollIdentityAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.EnrollIdentityResponse
+  @objc deinit
+}
+public protocol VerifyPersonRepositoryProtocol {
+  func verifyPerson(_ request: SmartVerifyIOSSDK.VerifyPersonRequest) async throws -> SmartVerifyIOSSDK.VerifyPersonResponse
+}
+public class VerifyPersonRepositoryImpl : SmartVerifyIOSSDK.VerifyPersonRepositoryProtocol {
+  public init(httpClient: any SmartVerifyIOSSDK.HTTPClient)
+  public func verifyPerson(_ request: SmartVerifyIOSSDK.VerifyPersonRequest) async throws -> SmartVerifyIOSSDK.VerifyPersonResponse
+  @objc deinit
+}
+public protocol EnrollPersonRepositoryProtocol {
+  func enrollPerson(_ request: SmartVerifyIOSSDK.EnrollPersonRequest) async throws -> SmartVerifyIOSSDK.EnrollPersonResponse
+}
+final public class EnrollPersonRepositoryImpl : SmartVerifyIOSSDK.EnrollPersonRepositoryProtocol {
+  public init(httpClient: any SmartVerifyIOSSDK.HTTPClient)
+  final public func enrollPerson(_ request: SmartVerifyIOSSDK.EnrollPersonRequest) async throws -> SmartVerifyIOSSDK.EnrollPersonResponse
+  @objc deinit
+}
+public class SmartVerifySDK {
+  public init()
+  public func enrollPerson(_ request: SmartVerifyIOSSDK.EnrollPersonAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.EnrollPersonResponse
+  public func verifyPerson(_ request: SmartVerifyIOSSDK.VerifyPersonAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.VerifyPersonResponse
+  public func enrollIdentity(_ request: SmartVerifyIOSSDK.EnrollIdentityAppRequest, from presenter: UIKit.UIViewController) async -> SmartVerifyIOSSDK.EnrollIdentityResponse
+  @objc deinit
+}
+public protocol EnrollIdentityRepositoryProtocol {
+  func enrollIdentity(_ request: SmartVerifyIOSSDK.EnrollIdentityRequest) async throws -> SmartVerifyIOSSDK.EnrollIdentityResponse
+}
+final public class EnrollIdentityRepositoryImpl : SmartVerifyIOSSDK.EnrollIdentityRepositoryProtocol {
+  public init(httpClient: any SmartVerifyIOSSDK.HTTPClient)
+  final public func enrollIdentity(_ request: SmartVerifyIOSSDK.EnrollIdentityRequest) async throws -> SmartVerifyIOSSDK.EnrollIdentityResponse
+  @objc deinit
+}
+public struct EncryptionUtil {
+  public static let PUBLIC_KEY: Swift.String
+  public static let MAX_CHUNK_SIZE: Swift.Int
+  public static let CHUNK_DELIMITER: Swift.String
+  public static let TIMESTAMP_DELIMITER: Swift.String
+}
+public struct VerifyPersonRequest : Swift.Encodable {
+  public let channelId: Swift.Int
+  public let refUserId: Swift.String
+  public let biometricHash: Swift.String
+  public init(channelId: Swift.Int, refUserId: Swift.String, biometricHash: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct VerifyPersonAppRequest {
+  public let refUserId: Swift.String
+  public init(refUserId: Swift.String)
+}
+public struct VerifyPersonResponse : Swift.Decodable {
+  public let administrativeModel: SmartVerifyIOSSDK.VerifyPersonResponse.AdministrativeModel
+  public struct AdministrativeModel : Swift.Decodable {
+    public let code: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public var code: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public var success: Swift.Bool {
+    get
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+public class EncryptionService {
+  public init()
+  public func encryptBiometricHash(_ biometricHash: Swift.String) -> Swift.String?
+  @objc deinit
+}
+public struct EnrollPersonRequest : Swift.Encodable {
+  public let channelId: Swift.Int
+  public let refUserId: Swift.String
+  public let biometricHash: Swift.String
+  public let unique: Swift.Bool
+  public init(channelId: Swift.Int, refUserId: Swift.String, biometricHash: Swift.String, unique: Swift.Bool = false)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct EnrollPersonAppRequest {
+  public let refUserId: Swift.String
+  public init(refUserId: Swift.String)
+}
+public struct EnrollPersonResponse : Swift.Decodable {
+  public let administrativeModel: SmartVerifyIOSSDK.EnrollPersonResponse.AdministrativeModel
+  public struct AdministrativeModel : Swift.Decodable {
+    public let code: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public var code: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public var success: Swift.Bool {
+    get
+  }
+  public init(administrativeModel: SmartVerifyIOSSDK.EnrollPersonResponse.AdministrativeModel)
+  public init(from decoder: any Swift.Decoder) throws
+}

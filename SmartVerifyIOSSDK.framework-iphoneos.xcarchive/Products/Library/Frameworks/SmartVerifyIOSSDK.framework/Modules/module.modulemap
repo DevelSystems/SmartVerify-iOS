@@ -1,0 +1,9 @@
+//
+//  module.modulemap
+//  SmartVerifyIOSSDK
+
+framework module SmartVerifyIOSSDK {
+  umbrella header "LuxandFaceSDK.h"
+  export *
+  link "fsdk-static"
+}
