@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		e0Qv5kx71hFkuDIeSY2rGulNmkg=
+		7K+G6fFu9GrH5dvRd1aNfFQ/Yio=
 		</data>
 		<key>Headers/SmartVerifyIOSSDK.h</key>
 		<data>
@@ -14,31 +14,31 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		o+JlN3WlXZ0MdrJiS5lrR1miwfk=
+		sMK+665VsaMAzsIKv5iBUBvsWa8=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		BvrSd8PdJlHj3TzjhCHIMq/ZBT4=
+		k2I5XL2mq0+lsj1SEfM0lVJurLs=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		EO9YP+HQX2yu7yw5FTEhAfdZQnI=
+		nEzJq+4dYsNO0x5mwwsNq4i81WY=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FEAN23ynI6OTj19S/kO4kY7rsRU=
+		gvjY6PHEWD//MMdXrV7zR3XiA2U=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		EO9YP+HQX2yu7yw5FTEhAfdZQnI=
+		nEzJq+4dYsNO0x5mwwsNq4i81WY=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		El1AYrrsMwjh21LVJMXoL7PxcFE=
+		0AvBOD+ekIYmsPvFOeZVJldwJWw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		Ud36ctoCWY1c99byTTUC1bVfyw8=
+		i68bqxvivwdL1OMHxeR+ZhoK3gY=
 		</data>
 		<key>PrivateHeaders/LuxandFaceSDK.h</key>
 		<data>
@@ -51,7 +51,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mAOy3wSu10WZ4T2ZBBpR06MxoztmZs7pISM6aVIRjsc=
+			ir7nFM/wy809Mbr6H1ao4sxMfZiGKQByox+nahMJlrg=
 			</data>
 		</dict>
 		<key>Headers/SmartVerifyIOSSDK.h</key>
@@ -65,42 +65,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kcvGc9qYzXCtJHlTGCffn/PzQHqJ9F401/4eQwtlG6s=
+			2kEVuuI+QkLG/8CSuLmZCprjae7b5TznehRytnZAv1k=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			udGcS6JATKxww+EdIKLCEi2N6nQFZ7qa9mnazJ4EmcI=
+			zjHNv8KY19dtbJevY43aadcdCqN3WvWTFWWebVs+5RQ=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Oci9VZLm87Mwo+6flTMkzmUN3szUaK8cveUcLABDtRs=
+			EGbhCl0XibE3HsCoZMgufUIaYu4I/gPBJ5Scayv832I=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			udGcS6JATKxww+EdIKLCEi2N6nQFZ7qa9mnazJ4EmcI=
+			zjHNv8KY19dtbJevY43aadcdCqN3WvWTFWWebVs+5RQ=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mJIdLKvWX61xIK88GQn2fXcYUA3akl74oX4i0tKg1Jo=
+			OQ5OtVmlEcmox3evlDDo76RaOlIqN6KUVP8Ugm+rdFs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HCF2T7yLAjMOMF/QaLh2ND6tk4z17KMRip7xh1GtEes=
+			corIfVXju+6KlSWrDxcg5ogTdtHJ12dtVhxNU3/yQlA=
 			</data>
 		</dict>
 		<key>PrivateHeaders/LuxandFaceSDK.h</key>
