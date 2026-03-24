@@ -6,43 +6,127 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		7K+G6fFu9GrH5dvRd1aNfFQ/Yio=
+		fsEQk+b71/zWrz/60aRsr1nAfIU=
+		</data>
+		<key>Headers/LuxandBridge.h</key>
+		<data>
+		GgpJiUaGOeuCz5yRpSyFsqa4JB8=
+		</data>
+		<key>Headers/LuxandFaceSDK.h</key>
+		<data>
+		RfqCXTUVrphutw/g53wKkf4nVas=
 		</data>
 		<key>Headers/SmartVerifyIOSSDK.h</key>
 		<data>
-		RXbzxpdFhHVl2V/lxnr4ncZen9M=
+		EGl6DYLwASjFb/4Sk3Qh888MJbs=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		sMK+665VsaMAzsIKv5iBUBvsWa8=
+		evvrzA7DNWfWUjyfVIV6Id93HWI=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		k2I5XL2mq0+lsj1SEfM0lVJurLs=
+		a8EeIwYIfx/gnTzeCEaDyeSPB68=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		nEzJq+4dYsNO0x5mwwsNq4i81WY=
+		8jesDHKIyur/bPLqIsbRCBkpgHo=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		gvjY6PHEWD//MMdXrV7zR3XiA2U=
+		m8LqPgs0oSppBSu86AvZHrevwkk=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		nEzJq+4dYsNO0x5mwwsNq4i81WY=
+		8jesDHKIyur/bPLqIsbRCBkpgHo=
 		</data>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		0AvBOD+ekIYmsPvFOeZVJldwJWw=
+		Sd4DBna3LPebiWMXk6ctR3PN/MA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		i68bqxvivwdL1OMHxeR+ZhoK3gY=
+		sSXfgqJWUnfu34KzlHMmrN5cBOI=
 		</data>
-		<key>PrivateHeaders/LuxandFaceSDK.h</key>
+		<key>data/detection/detector.json</key>
 		<data>
-		RfqCXTUVrphutw/g53wKkf4nVas=
+		pAhffjobLTy5MCfl5tWmIqd5LQA=
+		</data>
+		<key>data/detection/ssd/ssd_f8.conf</key>
+		<data>
+		5Oh94XS0BtJw8S6/wXo97wvcOMQ=
+		</data>
+		<key>data/detection/ssd/ssd_new.conf</key>
+		<data>
+		5Oh94XS0BtJw8S6/wXo97wvcOMQ=
+		</data>
+		<key>data/models/tflite/detect/landmarks/lm_mo_ce_v3.tflite</key>
+		<data>
+		c5lnNdmnv/Dylhf0yx9+cHKY+tE=
+		</data>
+		<key>data/models/tflite/detect/landmarks/model.json</key>
+		<data>
+		JN3b/AJ/bM6q72k+QqcafPdIn8M=
+		</data>
+		<key>data/models/tflite/detect/scrfd/model.json</key>
+		<data>
+		zVoFjtRVZvND++BeeHJUGWbhV2U=
+		</data>
+		<key>data/models/tflite/detect/scrfd/scrfd_500m_fp16_squeezed.tflite</key>
+		<data>
+		7A4KmhQkBRnkDUdRn6dlznogvWo=
+		</data>
+		<key>data/models/tflite/pad/061055aabb0301b4bb9fd96d69f39a48/061055aabb0301b4bb9fd96d69f39a48.tflite</key>
+		<data>
+		Opz7hqm7K2JF1KEo1wzdqdOBCHA=
+		</data>
+		<key>data/models/tflite/pad/061055aabb0301b4bb9fd96d69f39a48/model.json</key>
+		<data>
+		QtVXm13LavOVpFBINgJWikSritk=
+		</data>
+		<key>data/models/tflite/pad/7736fd16bbb809e4513f8d14f97cfacb/7736fd16bbb809e4513f8d14f97cfacb.tflite</key>
+		<data>
+		Guf5fkya4WjuYf1Ulu+PlH6RR7o=
+		</data>
+		<key>data/models/tflite/pad/7736fd16bbb809e4513f8d14f97cfacb/model.json</key>
+		<data>
+		zSUn51JoLVowmmEW5GoOpzavAuU=
+		</data>
+		<key>data/models/tflite/pad/8e8024b0ce4d388e363bb2ddbf6fc54f/8e8024b0ce4d388e363bb2ddbf6fc54f.tflite</key>
+		<data>
+		ztmtzIKLYdhqFfNQ137iL/7uKS0=
+		</data>
+		<key>data/models/tflite/pad/8e8024b0ce4d388e363bb2ddbf6fc54f/model.json</key>
+		<data>
+		ZRp0CEdF/rQH+Hi3jH/ETAEW7mI=
+		</data>
+		<key>data/models/tflite/quality/blur_color/model.json</key>
+		<data>
+		sNlbEZ4UiDfuK8YkLdl8GkuaO34=
+		</data>
+		<key>data/models/tflite/quality/blur_color/model_b_v1_f8.tflite</key>
+		<data>
+		3Yw69rWxQdOkE3yxQ5dFrca8dhQ=
+		</data>
+		<key>data/pipelines/42ea4dd82a97e1c8ca3960135440e74d.json</key>
+		<data>
+		4pmIXvFgevJ/Z9mK7ZZ5fMmB6Es=
+		</data>
+		<key>data/preprocessing/face_params.conf</key>
+		<data>
+		JU4SlyA0YF3qwoyTeg5HMok5rEM=
+		</data>
+		<key>data/quality/BlurColorNnet/model_b_v1.conf</key>
+		<data>
+		5Oh94XS0BtJw8S6/wXo97wvcOMQ=
+		</data>
+		<key>data/quality/BlurColorNnet/model_b_v1_f8.conf</key>
+		<data>
+		5Oh94XS0BtJw8S6/wXo97wvcOMQ=
+		</data>
+		<key>data/quality/exposition.conf</key>
+		<data>
+		5Oh94XS0BtJw8S6/wXo97wvcOMQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -51,63 +135,210 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ir7nFM/wy809Mbr6H1ao4sxMfZiGKQByox+nahMJlrg=
+			iDwujeLOtElFhDipFriBc0WdF5WzwJNi0dKQJ/fwgm0=
+			</data>
+		</dict>
+		<key>Headers/LuxandBridge.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5aReSHm0So9YIVsBik+1voUD7VA2DoJl9HboAs2a04I=
+			</data>
+		</dict>
+		<key>Headers/LuxandFaceSDK.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gidmVL1njzbOnVdIJHo4A9EBUpGDSuMTtYZlD2Trdhc=
 			</data>
 		</dict>
 		<key>Headers/SmartVerifyIOSSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b43rGXTeLYeSLrve9ImPgw18aW4RtFhJJ53xFt4Ylik=
+			dXKAWB6isxgQG01A/OraUhMv8Euf6cXoe3NQAPr/T70=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2kEVuuI+QkLG/8CSuLmZCprjae7b5TznehRytnZAv1k=
+			tXaOWpLZRqsnN+vXyUlYk0RIna5KFrUG3Yr+lXa74RU=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zjHNv8KY19dtbJevY43aadcdCqN3WvWTFWWebVs+5RQ=
+			EkjOVWQYen0aC87o3JKb5PSxihFwnwKMiRs95a4hHB0=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EGbhCl0XibE3HsCoZMgufUIaYu4I/gPBJ5Scayv832I=
+			JqG9+BE8vyart/tA+7o1rMnEdCT0PWXhh7C8hEi9yuw=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zjHNv8KY19dtbJevY43aadcdCqN3WvWTFWWebVs+5RQ=
+			EkjOVWQYen0aC87o3JKb5PSxihFwnwKMiRs95a4hHB0=
 			</data>
 		</dict>
 		<key>Modules/SmartVerifyIOSSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OQ5OtVmlEcmox3evlDDo76RaOlIqN6KUVP8Ugm+rdFs=
+			wormuyLWt9sLFFnz755TU20sYlWLpNOibLn83P4FEys=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			corIfVXju+6KlSWrDxcg5ogTdtHJ12dtVhxNU3/yQlA=
+			ErBzvRwKCpeuq5ruV1I3QVFwuD4RpXKs1wQmqcM7RIY=
 			</data>
 		</dict>
-		<key>PrivateHeaders/LuxandFaceSDK.h</key>
+		<key>data/detection/detector.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gidmVL1njzbOnVdIJHo4A9EBUpGDSuMTtYZlD2Trdhc=
+			M5zCRKflT0g0xsR9fo2WxicqJ+S1FXFfi2aRMatlllo=
+			</data>
+		</dict>
+		<key>data/detection/ssd/ssd_f8.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sCgnCVBHzt/r0etPL+GVD4nKLWxHZs3jeV3J4RQlB+M=
+			</data>
+		</dict>
+		<key>data/detection/ssd/ssd_new.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sCgnCVBHzt/r0etPL+GVD4nKLWxHZs3jeV3J4RQlB+M=
+			</data>
+		</dict>
+		<key>data/models/tflite/detect/landmarks/lm_mo_ce_v3.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			jryudoREJcv6CgCEe8n1FuT5OBHx+YoBc/d8G2Vlkus=
+			</data>
+		</dict>
+		<key>data/models/tflite/detect/landmarks/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			tz+Hk2pg5VfVmVWNjlKw+jVVZc+PNnjUOb1Dz2GjDHY=
+			</data>
+		</dict>
+		<key>data/models/tflite/detect/scrfd/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZqscwJebmwc5A1t7RIIQTNytEQSWwKtU7ELpotURdOI=
+			</data>
+		</dict>
+		<key>data/models/tflite/detect/scrfd/scrfd_500m_fp16_squeezed.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gWdfNjX9duOXJynqLDTdo3cFlKLU1WAb3TcsvYeAxW8=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/061055aabb0301b4bb9fd96d69f39a48/061055aabb0301b4bb9fd96d69f39a48.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			8qRZPCDdpxgXS0JXBOPBVV0sXrPfRN7TeO0ucFK1fZk=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/061055aabb0301b4bb9fd96d69f39a48/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			VS2dm5SBP2HD9WzsUaKuoRNgZdBy6aEoDkynkSImias=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/7736fd16bbb809e4513f8d14f97cfacb/7736fd16bbb809e4513f8d14f97cfacb.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			flQq+tnPcumeeoDi5rWPU0pUnU9e0EoRJuOzQwsGPz4=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/7736fd16bbb809e4513f8d14f97cfacb/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xrU4VuYuqtVWOS09fv53GHwcVzexdfsILESt5Bzx6Lw=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/8e8024b0ce4d388e363bb2ddbf6fc54f/8e8024b0ce4d388e363bb2ddbf6fc54f.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IUnNTFEhD1fJ0ofsuTpsVhZvULSP6o8QUBj/Fi9Y7rU=
+			</data>
+		</dict>
+		<key>data/models/tflite/pad/8e8024b0ce4d388e363bb2ddbf6fc54f/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			W7vzvEpgvuuP5/ATmWGahVrT4S7T7wjl4C7vy/X9f5E=
+			</data>
+		</dict>
+		<key>data/models/tflite/quality/blur_color/model.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2uOyT4beDWIvJyFA+lw34zn1qI6oxl6BHy7XZV5Zl5Y=
+			</data>
+		</dict>
+		<key>data/models/tflite/quality/blur_color/model_b_v1_f8.tflite</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			OaLlo2vPpaFOeL6qTWMYp1lv6xKnlgFVlumConsLq20=
+			</data>
+		</dict>
+		<key>data/pipelines/42ea4dd82a97e1c8ca3960135440e74d.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			u0Y+pCbq/zU/3f0pKjTHDQSuP/aKdKQ/inlxhlCDxMM=
+			</data>
+		</dict>
+		<key>data/preprocessing/face_params.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			OePS2Zh73q2A5fGD134kwYAtiLCDd4Y0OjRPE14vHmo=
+			</data>
+		</dict>
+		<key>data/quality/BlurColorNnet/model_b_v1.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sCgnCVBHzt/r0etPL+GVD4nKLWxHZs3jeV3J4RQlB+M=
+			</data>
+		</dict>
+		<key>data/quality/BlurColorNnet/model_b_v1_f8.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sCgnCVBHzt/r0etPL+GVD4nKLWxHZs3jeV3J4RQlB+M=
+			</data>
+		</dict>
+		<key>data/quality/exposition.conf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			sCgnCVBHzt/r0etPL+GVD4nKLWxHZs3jeV3J4RQlB+M=
 			</data>
 		</dict>
 	</dict>

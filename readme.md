@@ -10,11 +10,22 @@ Install into your project:
 ```bash
 https://github.com/DevelSystems/SmartVerify-iOS
 ```
+
+- Go to your application's Target.
+
+- Go to the General tab.
+
+- Scroll down to the Frameworks, Libraries, and Embedded Content section.
+
+- Make sure both SmartVerifyIOSSDK and FaceSdk.xcframework are listed and configured as "Embed & Sign" (if apply)
+
+- If any are missing, you need to expand the installed SmartVerifyIOSSDK dependency package and drag and drop into Frameworks, Libraries, and Embedded Content section.
+
 ## Requirements
 
 - iOS 13.0+
 - Xcode 14+
-- Swift 5.9+
+- Swift 6.2+
 - Physical device required for biometric capture (camera access)
 
 ## Usage 

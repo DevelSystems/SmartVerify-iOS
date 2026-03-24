@@ -1375,6 +1375,13 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "SmartVerifyIOSSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "SmartVerifyIOSSDK",
         "declAttributes": [
           "RawDocComment"
@@ -2450,6 +2457,43 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "cameraNotAvailableOnSimulator",
+            "printedName": "cameraNotAvailableOnSimulator",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(SmartVerifyIOSSDK.SmartVerifyError.Type) -> SmartVerifyIOSSDK.SmartVerifyError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SmartVerifyError",
+                    "printedName": "SmartVerifyIOSSDK.SmartVerifyError",
+                    "usr": "s:17SmartVerifyIOSSDK0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "SmartVerifyIOSSDK.SmartVerifyError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SmartVerifyError",
+                        "printedName": "SmartVerifyIOSSDK.SmartVerifyError",
+                        "usr": "s:17SmartVerifyIOSSDK0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:17SmartVerifyIOSSDK0aB5ErrorO29cameraNotAvailableOnSimulatoryA2CmF",
+            "mangledName": "$s17SmartVerifyIOSSDK0aB5ErrorO29cameraNotAvailableOnSimulatoryA2CmF",
+            "moduleName": "SmartVerifyIOSSDK"
+          },
+          {
             "kind": "Function",
             "name": "==",
             "printedName": "==(_:_:)",
@@ -3175,14 +3219,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "ResponseStatusModel",
-                "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel",
-                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV"
+                "name": "Optional",
+                "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ResponseStatusModel",
+                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel",
+                    "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVvp",
-            "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVvp",
+            "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVSgvp",
+            "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVSgvp",
             "moduleName": "SmartVerifyIOSSDK",
             "declAttributes": [
               "HasStorage",
@@ -3198,14 +3250,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "ResponseStatusModel",
-                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel",
-                    "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV"
+                    "name": "Optional",
+                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ResponseStatusModel",
+                        "printedName": "SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel",
+                        "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVvg",
-                "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVvg",
+                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVSgvg",
+                "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV14responseStatusAC0fH5ModelVSgvg",
                 "moduleName": "SmartVerifyIOSSDK",
                 "implicit": true,
                 "accessorKind": "get"
@@ -3219,14 +3279,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "ConfigurationModel",
-                "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel",
-                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV18ConfigurationModelV"
+                "name": "Optional",
+                "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConfigurationModel",
+                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel",
+                    "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV18ConfigurationModelV"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVvp",
-            "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVvp",
+            "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVSgvp",
+            "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVSgvp",
             "moduleName": "SmartVerifyIOSSDK",
             "declAttributes": [
               "HasStorage",
@@ -3242,14 +3310,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "ConfigurationModel",
-                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel",
-                    "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV18ConfigurationModelV"
+                    "name": "Optional",
+                    "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConfigurationModel",
+                        "printedName": "SmartVerifyIOSSDK.InitWireResponse.ConfigurationModel",
+                        "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV18ConfigurationModelV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVvg",
-                "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVvg",
+                "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVSgvg",
+                "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV13configurationAC18ConfigurationModelVSgvg",
                 "moduleName": "SmartVerifyIOSSDK",
                 "implicit": true,
                 "accessorKind": "get"
@@ -3731,7 +3807,9 @@
                 "usr": "s:17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV4fromAEs7Decoder_p_tKcfc",
                 "mangledName": "$s17SmartVerifyIOSSDK16InitWireResponseV0F11StatusModelV4fromAEs7Decoder_p_tKcfc",
                 "moduleName": "SmartVerifyIOSSDK",
-                "implicit": true,
+                "declAttributes": [
+                  "AccessControl"
+                ],
                 "throwing": true,
                 "init_kind": "Designated"
               }
@@ -4761,378 +4839,469 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/API\/HTTPClient.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/API\/HTTPClient.swift",
       "kind": "IntegerLiteral",
       "offset": 524,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/API\/HTTPClient.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/API\/HTTPClient.swift",
       "kind": "BooleanLiteral",
       "offset": 651,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "StringLiteral",
       "offset": 178,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 228,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 276,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 325,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "StringLiteral",
       "offset": 376,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "StringLiteral",
       "offset": 426,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "IntegerLiteral",
       "offset": 474,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Config\/SmartVerifyConfig.swift",
       "kind": "StringLiteral",
       "offset": 525,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
       "kind": "StringLiteral",
       "offset": 181,
       "length": 444,
       "value": "\"-----BEGIN RSA PUBLIC KEY-----\nMIIBCgKCAQEAxNXkk\/d9gvqQd\/g4QH694dbNz9K7JQJBZVHPsjk6Ptgj\/fJL6QLeJGKlKhbgU7mLJHwRwitBfiF3cm14cMrcaR3hLpjnVhzksk7+ONoeSgVXGBGBRm454cl5\/+udPynseXJckP\/WhGgZXdsNnUmPR9DYeh9IDf\/qbEp5KKED0yaa7P9uE7dG7sB2M5jOY7dcg2fzpXqDQW49q2YtoId+O4DZhOPjbMUd0tgyuSogv7McErWYC3BI0Vd8VJOSXuBLwGLENbRbsIkObsuWVRdSNYruZ6KEF8qEi2JuDjxiEuLoxIFhQW+pEeZKvxUJGoo2++VmLAYdh64J0rMs02Aq1QIDAQAB\n-----END RSA PUBLIC KEY-----\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
       "kind": "IntegerLiteral",
       "offset": 670,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
       "kind": "StringLiteral",
       "offset": 719,
       "length": 3,
       "value": "\"|\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Encryption\/EncryptionUtil.swift",
       "kind": "StringLiteral",
       "offset": 772,
       "length": 4,
       "value": "\"||\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionCamera.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/LuxandHelper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 139,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionCamera.swift",
       "kind": "IntegerLiteral",
       "offset": 529,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionCamera.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionCamera.swift",
       "kind": "IntegerLiteral",
       "offset": 556,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 837,
+      "length": 12,
+      "value": "\" VER LOGS \""
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 754,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 779,
-      "length": 4,
-      "value": "1024"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 808,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 842,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 869,
-      "length": 1,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1087,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1366,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1404,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1443,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1470,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1505,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1543,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1662,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1712,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2032,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2101,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2127,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2238,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2276,
-      "length": 3,
-      "value": "100"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2373,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 3976,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12056,
+      "offset": 916,
       "length": 2,
-      "value": "24"
+      "value": "14"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12059,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12071,
-      "length": 2,
-      "value": "30"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12074,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12085,
-      "length": 2,
-      "value": "49"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12088,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 12100,
+      "offset": 1005,
       "length": 3,
-      "value": "0.7"
+      "value": "0.8"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 12153,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 12459,
+      "offset": 1091,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1149,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5014,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 12495,
+      "offset": 5040,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5065,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5094,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Utils\/Validators\/TimestampValidator.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5128,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5155,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5244,
+      "length": 2,
+      "value": "46"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5247,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5259,
+      "length": 3,
+      "value": "204"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5263,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5274,
+      "length": 3,
+      "value": "113"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5278,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 5290,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 5314,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 5363,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5631,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5910,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5948,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5987,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6014,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6049,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6087,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6206,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 6250,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6314,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 6369,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6425,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6484,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6804,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6936,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 6983,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7146,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7172,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7283,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7321,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7418,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10543,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17927,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Utils\/Validators\/TimestampValidator.swift",
       "kind": "IntegerLiteral",
       "offset": 469,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
       "kind": "StringLiteral",
       "offset": 157,
       "length": 46,
       "value": "\"https:\/\/dev-apigateway.smartverifyonline.com\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
       "kind": "StringLiteral",
       "offset": 230,
-      "length": 34,
-      "value": "\"ee47fcb2c8754664ad7d77ad4992a43d\""
+      "length": 38,
+      "value": "\"3268A075-2837-400B-B3C6-242AC0BF1D47\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
       "kind": "StringLiteral",
-      "offset": 289,
+      "offset": 293,
       "length": 34,
       "value": "\"a7b3d4e5f6c1d2a3b4c5e6f7a1b2c3d4\""
     },
     {
-      "filePath": "\/Users\/alejandro\/proyects\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/Secrets.swift",
       "kind": "StringLiteral",
-      "offset": 351,
+      "offset": 355,
       "length": 34,
       "value": "\"3a1f9c4d8b67a5e2c1f3d7e9ab4c8d2f\""
     },
     {
-      "filePath": "\/Users\/alejandro\/Library\/Developer\/Xcode\/DerivedData\/PassiveLivenessRecognition-gvgmqwutnwotjadfbrxmwnkntxob\/Build\/Intermediates.noindex\/ArchiveIntermediates\/SmartVerifyIOSSDK\/IntermediateBuildFilesPath\/PassiveLivenessRecognition.build\/Release-iphoneos\/SmartVerifyIOSSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/ecardona\/Library\/Developer\/Xcode\/DerivedData\/PassiveLivenessRecognition-fxdkhlodfcllukbmjdcixvhkefqo\/Build\/Intermediates.noindex\/ArchiveIntermediates\/SmartVerifyIOSSDK\/IntermediateBuildFilesPath\/PassiveLivenessRecognition.build\/Release-iphoneos\/SmartVerifyIOSSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 726,
       "length": 9,
       "value": "\"ic_back\""
     },
     {
-      "filePath": "\/Users\/alejandro\/Library\/Developer\/Xcode\/DerivedData\/PassiveLivenessRecognition-gvgmqwutnwotjadfbrxmwnkntxob\/Build\/Intermediates.noindex\/ArchiveIntermediates\/SmartVerifyIOSSDK\/IntermediateBuildFilesPath\/PassiveLivenessRecognition.build\/Release-iphoneos\/SmartVerifyIOSSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/ecardona\/Library\/Developer\/Xcode\/DerivedData\/PassiveLivenessRecognition-fxdkhlodfcllukbmjdcixvhkefqo\/Build\/Intermediates.noindex\/ArchiveIntermediates\/SmartVerifyIOSSDK\/IntermediateBuildFilesPath\/PassiveLivenessRecognition.build\/Release-iphoneos\/SmartVerifyIOSSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 860,
       "length": 10,
