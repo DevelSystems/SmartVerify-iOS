@@ -297,6 +297,13 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "HTTPClient",
+            "printedName": "HTTPClient",
+            "usr": "s:17SmartVerifyIOSSDK10HTTPClientP",
+            "mangledName": "$s17SmartVerifyIOSSDK10HTTPClientP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -308,13 +315,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "HTTPClient",
-            "printedName": "HTTPClient",
-            "usr": "s:17SmartVerifyIOSSDK10HTTPClientP",
-            "mangledName": "$s17SmartVerifyIOSSDK10HTTPClientP"
           }
         ]
       },
@@ -1543,9 +1543,9 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "GetBiometricHashResponse",
+                "printedName": "SmartVerifyIOSSDK.GetBiometricHashResponse",
+                "usr": "s:17SmartVerifyIOSSDK24GetBiometricHashResponseV"
               },
               {
                 "kind": "TypeNominal",
@@ -1555,13 +1555,14 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:17SmartVerifyIOSSDK23BiometricCaptureServiceC07captureD4Data4fromSSSo16UIViewControllerC_tYaKFZ",
-            "mangledName": "$s17SmartVerifyIOSSDK23BiometricCaptureServiceC07captureD4Data4fromSSSo16UIViewControllerC_tYaKFZ",
+            "usr": "s:17SmartVerifyIOSSDK23BiometricCaptureServiceC07captureD4Data4fromAA03GetD12HashResponseVSo16UIViewControllerC_tYaKFZ",
+            "mangledName": "$s17SmartVerifyIOSSDK23BiometricCaptureServiceC07captureD4Data4fromAA03GetD12HashResponseVSo16UIViewControllerC_tYaKFZ",
             "moduleName": "SmartVerifyIOSSDK",
             "static": true,
             "declAttributes": [
               "Final",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -1796,13 +1797,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -1814,6 +1808,13 @@
             "printedName": "LocalizedError",
             "usr": "s:10Foundation14LocalizedErrorP",
             "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2171,17 +2172,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
             "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2582,13 +2583,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -2600,6 +2594,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2711,17 +2712,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
             "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -2863,6 +2864,50 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "payload",
+            "printedName": "payload",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:17SmartVerifyIOSSDK24GetBiometricHashResponseV7payloadSSvp",
+            "mangledName": "$s17SmartVerifyIOSSDK24GetBiometricHashResponseV7payloadSSvp",
+            "moduleName": "SmartVerifyIOSSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:17SmartVerifyIOSSDK24GetBiometricHashResponseV7payloadSSvg",
+                "mangledName": "$s17SmartVerifyIOSSDK24GetBiometricHashResponseV7payloadSSvg",
+                "moduleName": "SmartVerifyIOSSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(from:)",
@@ -2907,17 +2952,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
             "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3059,17 +3104,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
             "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3193,17 +3238,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
             "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -3831,17 +3876,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Decodable",
                 "printedName": "Decodable",
                 "usr": "s:Se",
                 "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               }
             ]
           },
@@ -4202,17 +4247,17 @@
               },
               {
                 "kind": "Conformance",
-                "name": "Escapable",
-                "printedName": "Escapable",
-                "usr": "s:s9EscapableP",
-                "mangledName": "$ss9EscapableP"
-              },
-              {
-                "kind": "Conformance",
                 "name": "Decodable",
                 "printedName": "Decodable",
                 "usr": "s:Se",
                 "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
               }
             ]
           },
@@ -4260,17 +4305,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
             "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           }
         ]
       },
@@ -4422,6 +4467,13 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "InitRepositoryProtocol",
+            "printedName": "InitRepositoryProtocol",
+            "usr": "s:17SmartVerifyIOSSDK22InitRepositoryProtocolP",
+            "mangledName": "$s17SmartVerifyIOSSDK22InitRepositoryProtocolP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -4433,13 +4485,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "InitRepositoryProtocol",
-            "printedName": "InitRepositoryProtocol",
-            "usr": "s:17SmartVerifyIOSSDK22InitRepositoryProtocolP",
-            "mangledName": "$s17SmartVerifyIOSSDK22InitRepositoryProtocolP"
           }
         ]
       },
@@ -5092,169 +5137,176 @@
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 5335,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 5363,
+      "offset": 5384,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5631,
+      "offset": 5652,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5910,
+      "offset": 5931,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5948,
+      "offset": 5969,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 5987,
+      "offset": 6008,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6014,
+      "offset": 6035,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6049,
+      "offset": 6070,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6087,
+      "offset": 6108,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6206,
+      "offset": 6227,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "StringLiteral",
-      "offset": 6250,
+      "offset": 6271,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6314,
+      "offset": 6335,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 6369,
+      "offset": 6390,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6425,
+      "offset": 6446,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 6484,
+      "offset": 6505,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6804,
+      "offset": 6825,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 6936,
+      "offset": 6957,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 6983,
+      "offset": 7004,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7146,
+      "offset": 7167,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7172,
+      "offset": 7193,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7283,
+      "offset": 7304,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 7321,
+      "offset": 7342,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 7418,
+      "offset": 7439,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 10543,
+      "offset": 10572,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ecardona\/Development\/ios\/SmartVerify.iOSSDK\/SmartVerifyIOSSDK\/Core\/PassiveLiveness\/RecognitionViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 17927,
+      "offset": 17970,
       "length": 5,
       "value": "false"
     },
