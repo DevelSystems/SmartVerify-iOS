@@ -3,8 +3,10 @@
 //  SmartVerifyIOSSDK
 
 framework module SmartVerifyIOSSDK {
-  umbrella header "LuxandFaceSDK.h"
+  umbrella header "SmartVerifyIOSSDK.h"
   export *
+  module * { export * }
+
   link "fsdk-static"
   link "IBetaPlugin"
 }

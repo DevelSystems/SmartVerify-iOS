@@ -1,0 +1,366 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.1 effective-5.10 (swiftlang-6.2.1.4.8 clang-1700.4.4.1)
+// swift-module-flags: -target arm64-apple-ios14.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SmartVerifyIOSSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.1
+import AVFoundation
+import AVKit
+import CommonCrypto
+import CoreVideo
+import CryptoKit
+import DeveloperToolsSupport
+import Foundation
+import Network
+import Security
+import SmartId
+@_exported import SmartVerifyIOSSDK
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public protocol HTTPClient {
+  func getJSON(path: Swift.String, headers: [Swift.String : Swift.String]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  func getJSON(path: Swift.String) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  func postJSON(path: Swift.String, body: Foundation.Data, headers: [Swift.String : Swift.String]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+}
+final public class DefaultHTTPClient : SmartVerifyIOSSDK.HTTPClient {
+  public init(enableLogs: Swift.Bool = true)
+  final public func getJSON(path: Swift.String) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  final public func getJSON(path: Swift.String, headers: [Swift.String : Swift.String]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  final public func postJSON(path: Swift.String, body: Foundation.Data, headers: [Swift.String : Swift.String]) async throws -> (Foundation.Data, Foundation.HTTPURLResponse)
+  @objc deinit
+}
+public class EncryptionService {
+  public init()
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func encryptBiometricHash(_ biometricHash: Swift.String) -> Swift.String?
+  #endif
+  @objc deinit
+}
+public struct EncryptionUtil {
+  public static let PUBLIC_KEY: Swift.String
+  public static let MAX_CHUNK_SIZE: Swift.Int
+  public static let CHUNK_DELIMITER: Swift.String
+  public static let TIMESTAMP_DELIMITER: Swift.String
+}
+public struct EncryptionEnvelope : Swift.Codable {
+  public let v: Swift.Int
+  public let alg: Swift.String
+  public let kid: Swift.String
+  public let iv: Swift.String
+  public let ct: Swift.String
+  public let aad: Swift.String
+  public init(v: Swift.Int, alg: Swift.String, kid: Swift.String, iv: Swift.String, ct: Swift.String, aad: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct SmartVerifyTheme {
+  public var brand: SmartVerifyIOSSDK.BrandTokens?
+  public var text: SmartVerifyIOSSDK.TextTokens?
+  public var surface: SmartVerifyIOSSDK.SurfaceTokens?
+  public var guides: SmartVerifyIOSSDK.GuidesTokens?
+  public var buttons: SmartVerifyIOSSDK.ButtonsTokens?
+  public var shapes: SmartVerifyIOSSDK.ShapesTokens?
+  public var typography: SmartVerifyIOSSDK.TypographyTokens?
+  public var hints: SmartVerifyIOSSDK.HintsTokens?
+  public var feedback: SmartVerifyIOSSDK.FeedbackTokens?
+  public var strings: SmartVerifyIOSSDK.StringsOverride?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(brand: SmartVerifyIOSSDK.BrandTokens? = nil, text: SmartVerifyIOSSDK.TextTokens? = nil, surface: SmartVerifyIOSSDK.SurfaceTokens? = nil, guides: SmartVerifyIOSSDK.GuidesTokens? = nil, buttons: SmartVerifyIOSSDK.ButtonsTokens? = nil, shapes: SmartVerifyIOSSDK.ShapesTokens? = nil, typography: SmartVerifyIOSSDK.TypographyTokens? = nil, hints: SmartVerifyIOSSDK.HintsTokens? = nil, feedback: SmartVerifyIOSSDK.FeedbackTokens? = nil, strings: SmartVerifyIOSSDK.StringsOverride? = nil)
+  #endif
+}
+public struct BrandTokens {
+  public var primary: Swift.String?
+  public var onPrimary: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(primary: Swift.String? = nil, onPrimary: Swift.String? = nil)
+  #endif
+}
+public struct TextTokens {
+  public var title: Swift.String?
+  public var body: Swift.String?
+  public var onCamera: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(title: Swift.String? = nil, body: Swift.String? = nil, onCamera: Swift.String? = nil)
+  #endif
+}
+public struct SurfaceTokens {
+  public var background: Swift.String?
+  public var scrim: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(background: Swift.String? = nil, scrim: Swift.String? = nil)
+  #endif
+}
+public struct GuidesTokens {
+  public var frameStroke: Swift.String?
+  public var scanLine: Swift.String?
+  public var frameCornerLength: CoreFoundation.CGFloat?
+  public var frameCornerThickness: CoreFoundation.CGFloat?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(frameStroke: Swift.String? = nil, scanLine: Swift.String? = nil, frameCornerLength: CoreFoundation.CGFloat? = nil, frameCornerThickness: CoreFoundation.CGFloat? = nil)
+  #endif
+}
+public struct ButtonsTokens {
+  public var capture: SmartVerifyIOSSDK.ButtonsCaptureTokens?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(capture: SmartVerifyIOSSDK.ButtonsCaptureTokens? = nil)
+  #endif
+}
+public struct ButtonsCaptureTokens {
+  public var ringColor: Swift.String?
+  public var coreColor: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(ringColor: Swift.String? = nil, coreColor: Swift.String? = nil)
+  #endif
+}
+public struct ShapesTokens {
+  public var hintRadius: CoreFoundation.CGFloat?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(hintRadius: CoreFoundation.CGFloat? = nil)
+  #endif
+}
+public struct TypographyTokens {
+  public var family: Swift.String?
+  public var titleSize: CoreFoundation.CGFloat?
+  public var bodySize: CoreFoundation.CGFloat?
+  public var hintSize: CoreFoundation.CGFloat?
+  public var titleWeight: Swift.Int?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(family: Swift.String? = nil, titleSize: CoreFoundation.CGFloat? = nil, bodySize: CoreFoundation.CGFloat? = nil, hintSize: CoreFoundation.CGFloat? = nil, titleWeight: Swift.Int? = nil)
+  #endif
+}
+public struct HintsTokens {
+  public var info: SmartVerifyIOSSDK.HintStateTokens?
+  public var warning: SmartVerifyIOSSDK.HintStateTokens?
+  public var error: SmartVerifyIOSSDK.HintStateTokens?
+  public var success: SmartVerifyIOSSDK.HintStateTokens?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(info: SmartVerifyIOSSDK.HintStateTokens? = nil, warning: SmartVerifyIOSSDK.HintStateTokens? = nil, error: SmartVerifyIOSSDK.HintStateTokens? = nil, success: SmartVerifyIOSSDK.HintStateTokens? = nil)
+  #endif
+}
+public struct HintStateTokens {
+  public var bg: Swift.String?
+  public var text: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(bg: Swift.String? = nil, text: Swift.String? = nil)
+  #endif
+}
+public struct FeedbackTokens {
+  public var haptic: Swift.Bool?
+  public var sound: Swift.Bool?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(haptic: Swift.Bool? = nil, sound: Swift.Bool? = nil)
+  #endif
+}
+extension UIKit.UIColor {
+  #if compiler(>=5.3) && $NonescapableTypes
+  convenience public init?(hex: Swift.String)
+  #endif
+}
+public struct StringsOverride {
+  public init(from map: [Swift.String : Swift.String])
+  #if compiler(>=5.3) && $NonescapableTypes
+  public subscript(key: Swift.String) -> Swift.String? {
+    get
+  }
+  #endif
+}
+extension SmartVerifyIOSSDK.StringsOverride {
+  public static let keyFaceTitle: Swift.String
+  public static let keyFaceHintNotDetected: Swift.String
+  public static let keyDocFrontLabel: Swift.String
+  public static let keyDocBackLabel: Swift.String
+}
+public enum SmartVerifyTimestampValidator {
+  public static func validateWithinAbsoluteWindow(serverEpochSeconds: Swift.Int, graceMinutes: Swift.Int = 1) throws
+}
+@_hasMissingDesignatedInitializers public class BiometricCaptureService {
+  public static func captureBiometricData(from presenter: UIKit.UIViewController, timeoutSeconds: Swift.Int = 60) async throws -> SmartVerifyIOSSDK.GetFaceHashResponse
+  @objc deinit
+}
+public enum DocumentType : Swift.CaseIterable {
+  case guatemalanDPI
+  public var displayName: Swift.String {
+    get
+  }
+  public static func == (a: SmartVerifyIOSSDK.DocumentType, b: SmartVerifyIOSSDK.DocumentType) -> Swift.Bool
+  public typealias AllCases = [SmartVerifyIOSSDK.DocumentType]
+  nonisolated public static var allCases: [SmartVerifyIOSSDK.DocumentType] {
+    get
+  }
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum SmartVerifyError : Swift.Error, Swift.Equatable {
+  case sdkNotInitialized
+  case cameraPermissionDenied
+  case cameraNotAvailable
+  case captureCanceled
+  case deviceNotSecure
+  case sessionExpired
+  case themeError
+  case captureTimeout
+  case invalidApiKey
+  case userPermanentlyBlocked
+  case userTemporarilyBlocked
+  case deviceBlocked
+  case noInternetConnection
+  case channelNotFound
+  case internalError(code: Swift.String, message: Swift.String)
+  case serviceError(code: Swift.String, message: Swift.String)
+  public static func == (a: SmartVerifyIOSSDK.SmartVerifyError, b: SmartVerifyIOSSDK.SmartVerifyError) -> Swift.Bool
+}
+extension SmartVerifyIOSSDK.SmartVerifyError {
+  public var code: Swift.String {
+    get
+  }
+  public var localizedDescription: Swift.String {
+    get
+  }
+}
+public struct GetDocumentHashResponse {
+  public let code: Swift.String
+  public let message: Swift.String
+  public let documentHash: Swift.String
+}
+public struct GetFaceHashResponse {
+  public let code: Swift.String
+  public let message: Swift.String
+  public let faceHash: Swift.String
+}
+public struct GetTokenResponse : Swift.Decodable {
+  public let code: Swift.String
+  public let message: Swift.String
+  public let seed: Swift.String
+  public let ttl: Swift.Int64
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct InitResponse : Swift.Decodable {
+  public let code: Swift.String
+  public let message: Swift.String
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct GetTokenWireRequest : Swift.Encodable {
+  public let apiKey: Swift.String
+  public let channelId: Swift.Int
+  public let user: Swift.String
+  public let smartId: Swift.String
+  public init(apiKey: Swift.String, channelId: Swift.Int, user: Swift.String, smartId: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct GetTokenWireResponse : Swift.Decodable {
+  public let responseStatus: SmartVerifyIOSSDK.GetTokenWireResponse.ResponseStatusModel?
+  public let seed: Swift.String?
+  public let ttl: Swift.Int64?
+  public var errorCode: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public struct ResponseStatusModel : Swift.Decodable {
+    public let errorCode: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct InitWireRequest : Swift.Encodable {
+  public let apiKey: Swift.String
+  public let channelId: Swift.Int
+  public let user: Swift.String
+  public let smartId: Swift.String
+  public init(apiKey: Swift.String, channelId: Swift.Int, user: Swift.String, smartId: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+}
+public struct InitWireResponse : Swift.Decodable {
+  public let responseStatus: SmartVerifyIOSSDK.InitWireResponse.ResponseStatusModel?
+  public let liveness: Swift.Double
+  public let quality: Swift.Double
+  public let eyesOpen: Swift.Double
+  public let timestamp: Swift.Int
+  public let licenseKey: Swift.String
+  public var errorCode: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public struct ResponseStatusModel : Swift.Decodable {
+    public let errorCode: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct PayloadWireResponse : Swift.Decodable {
+  public let responseStatus: SmartVerifyIOSSDK.PayloadWireResponse.ResponseStatusModel?
+  public let data: Swift.String
+  public var errorCode: Swift.String {
+    get
+  }
+  public var message: Swift.String {
+    get
+  }
+  public struct ResponseStatusModel : Swift.Decodable {
+    public let errorCode: Swift.String
+    public let message: Swift.String
+    public init(from decoder: any Swift.Decoder) throws
+  }
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct SmartVerifyWireModels : Swift.Codable {
+  public var smartID: Swift.String
+  public var timeStamp: Swift.String
+  public var biometric: SmartVerifyIOSSDK.BiometricData
+  public var metrics: SmartVerifyIOSSDK.MetricsData
+  public init(smartID: Swift.String, timeStamp: Swift.String, biometric: SmartVerifyIOSSDK.BiometricData, metrics: SmartVerifyIOSSDK.MetricsData)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct BiometricData : Swift.Codable {
+  public var template: Swift.String
+  public var image: Swift.String
+  public var version: Swift.String
+  public init(template: Swift.String, image: Swift.String, version: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MetricsData : Swift.Codable {
+  public var liveness: SmartVerifyIOSSDK.MetricDetail
+  public var eyesOpen: SmartVerifyIOSSDK.MetricDetail
+  public var quality: SmartVerifyIOSSDK.MetricDetail
+  public init(liveness: SmartVerifyIOSSDK.MetricDetail, eyesOpen: SmartVerifyIOSSDK.MetricDetail, quality: SmartVerifyIOSSDK.MetricDetail)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MetricDetail : Swift.Codable {
+  public var value: Swift.Double
+  public var threshold: Swift.Double
+  public init(value: Swift.Double, threshold: Swift.Double)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+final public class GetDocumentHashUseCase {
+  public init()
+  final public func getDocumentHash(from presenter: UIKit.UIViewController, type: SmartVerifyIOSSDK.DocumentType, timeoutSeconds: Swift.Int) async throws -> SmartVerifyIOSSDK.GetDocumentHashResponse
+  @objc deinit
+}
+final public class GetFaceHashUseCase {
+  public init()
+  final public func getFaceHash(from presenter: UIKit.UIViewController, timeoutSeconds: Swift.Int) async throws -> SmartVerifyIOSSDK.GetFaceHashResponse
+  @objc deinit
+}
+final public class SmartVerifySDK {
+  public static var shared: SmartVerifyIOSSDK.SmartVerifySDK
+  public init()
+  final public func initialize(baseUrl: Swift.String, apiKey: Swift.String, user: Swift.String, channel: Swift.Int, theme: SmartVerifyIOSSDK.SmartVerifyTheme = SmartVerifyTheme()) async throws -> SmartVerifyIOSSDK.InitResponse
+  final public func getFaceHash(from presenter: UIKit.UIViewController, timeoutSeconds: Swift.Int = 60) async throws -> SmartVerifyIOSSDK.GetFaceHashResponse
+  final public func getDocumentHash(from presenter: UIKit.UIViewController, type: SmartVerifyIOSSDK.DocumentType = .guatemalanDPI, timeoutSeconds: Swift.Int = 60) async throws -> SmartVerifyIOSSDK.GetDocumentHashResponse
+  @objc deinit
+}
+extension SmartVerifyIOSSDK.DocumentType : Swift.Equatable {}
+extension SmartVerifyIOSSDK.DocumentType : Swift.Hashable {}

@@ -12,8 +12,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "SmartVerifyIOSSDK",
-      url: "https://github.com/DevelSystems/SmartVerify-iOS/releases/download/1.1.0/SmartVerifyIOSSDK.xcframework.zip",
-      checksum: "7dcbeb7c63b6f6b9ed9dec67621906f96f292834148f22703ba3379aef4fe4fa"
+      url: "https://github.com/DevelSystems/SmartVerify-iOS/releases/download/1.2.0/SmartVerifyIOSSDK.xcframework.zip",
+      checksum: "9e83fef0579a6575d88012972af20c8ff8ea25582d5279448580a46075f86c5c"
     )
   ]
 )
