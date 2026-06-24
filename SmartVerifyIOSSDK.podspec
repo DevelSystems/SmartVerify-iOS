@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "SmartVerifyIOSSDK"
-  s.version      = "1.2.3"
+  s.version      = "1.2.4"
   s.summary      = "SmartVerify SDK for iOS"
   s.description  = "SmartVerify SDK for iOS"
   s.homepage     = "https://github.com/DevelSystems/SmartVerify-iOS"
@@ -16,34 +16,43 @@ Pod::Spec.new do |s|
 
   s.vendored_frameworks = "SmartVerifyIOSSDK.xcframework"
 
-  # FaceSdk.framework is embedded inside SmartVerifyIOSSDK.framework/Frameworks/.
-  # It ships unsigned so each consumer app can stamp it with its own identity.
-  # This script pre-signs every slice of FaceSdk.framework found in the Pods
-  # directory before the [CP] Embed Pods Frameworks phase copies them into the
-  # app bundle — ensuring dyld accepts the signature at launch.
+  # FaceSdk.framework lives inside SmartVerifyIOSSDK.framework/Frameworks/.
+  # CocoaPods' [CP] Embed Pods Frameworks script signs only the outer framework,
+  # leaving the nested FaceSdk unsigned — which crashes dyld at launch.
+  # This phase runs with :any so it executes AFTER [CP] Embed Pods Frameworks,
+  # signs FaceSdk in the app bundle with the consumer's real identity, and
+  # re-signs the outer framework so its CodeResources hash reflects FaceSdk.
   s.script_phase = {
     :name               => "Sign FaceSdk embedded in SmartVerifyIOSSDK",
-    :execution_position => :after_compile,
+    :execution_position => :any,
     :shell_path         => "/bin/sh",
     :script             => <<~SHELL
       set -e
 
-      # Skip when code signing is not in play (simulator or explicitly disabled)
       if [ "${CODE_SIGNING_ALLOWED:-NO}" != "YES" ]; then exit 0; fi
       if [ -z "${EXPANDED_CODE_SIGN_IDENTITY:-}" ];  then exit 0; fi
 
-      XCFW="${PODS_ROOT}/SmartVerifyIOSSDK/SmartVerifyIOSSDK.xcframework"
-      if [ ! -d "$XCFW" ]; then exit 0; fi
+      FW_ROOT="${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/SmartVerifyIOSSDK.framework"
+      FACESDK_FW="$FW_ROOT/Frameworks/FaceSdk.framework"
 
-      # Sign every FaceSdk.framework slice present (device + simulator)
-      find "$XCFW" -name "FaceSdk.framework" 2>/dev/null | while read -r fw; do
-        echo "SmartVerifyIOSSDK: signing $fw"
-        codesign --force \
-                 --sign "${EXPANDED_CODE_SIGN_IDENTITY}" \
-                 --preserve-metadata=identifier,entitlements,flags \
-                 --timestamp=none \
-                 "$fw"
-      done
+      if [ ! -d "$FACESDK_FW" ]; then
+        echo "SmartVerifyIOSSDK: FaceSdk.framework not found at $FACESDK_FW — skipping"
+        exit 0
+      fi
+
+      echo "SmartVerifyIOSSDK: signing nested FaceSdk.framework"
+      codesign --force \
+               --sign "${EXPANDED_CODE_SIGN_IDENTITY}" \
+               --preserve-metadata=identifier,entitlements,flags \
+               --timestamp=none \
+               "$FACESDK_FW"
+
+      echo "SmartVerifyIOSSDK: re-signing SmartVerifyIOSSDK.framework"
+      codesign --force \
+               --sign "${EXPANDED_CODE_SIGN_IDENTITY}" \
+               --preserve-metadata=identifier,entitlements,flags \
+               --timestamp=none \
+               "$FW_ROOT"
     SHELL
   }
 end
