@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "SmartVerifyIOSSDK"
-  s.version      = "1.2.4"
+  s.version      = "1.2.5"
   s.summary      = "SmartVerify SDK for iOS"
   s.description  = "SmartVerify SDK for iOS"
   s.homepage     = "https://github.com/DevelSystems/SmartVerify-iOS"
